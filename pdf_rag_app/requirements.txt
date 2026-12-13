@@ -1,0 +1,23 @@
+# API keys from .env
+python-dotenv
+
+# 1. Loader (PDF)
+langchain-community
+pypdf
+
+# 2. Splitter
+langchain-text-splitters
+
+# 3. Embeddings (free, local)
+langchain-huggingface
+sentence-transformers
+
+# 4. Vector store
+faiss-cpu
+
+# 6. Prompt, chain, parser + LLM
+langchain-core
+langchain-openai
+
+# 7. Tracing / monitoring
+langsmith
