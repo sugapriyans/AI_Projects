@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+pdf_rag_app/vectorstore/
+pdf_rag_app/data/
+hybrid_rag_app/data/
